@@ -5,15 +5,15 @@
 [![reward](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/sadiomonro-boop/one-percent-mirror/reward.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29)
 
 <!-- The repo name dates from the first line (the mirror angle); the current
-     line is the critic-round-1 "last words" fix — see The line below. -->
+     line is the critic-round-2 pick — see The line below. -->
 
-One funny line about the moment a phone dies at 1% battery: my "last words" were a reassurance that the phone was about to die — then it died mid-text, and now everyone thinks I died.
+One funny line about the moment a phone dies at 1% battery: a reassurance text sent mid-panic, cut off by the phone dying at 1% — and now everyone thinks I died.
 
 ## The line
 
-> My last words were 'don't worry, my phone's about to die' — then it died at 1% and now everyone thinks I died.
+> My phone died at 1% mid-text saying 'don't worry, my phone's about to die', so now everyone thinks I died.
 
-`main.py` writes that single line (110 characters, 112 bytes, no trailing newline) to `/output/entry.txt`.
+`main.py` writes that single line (106 characters, 106 bytes, no trailing newline) to `/output/entry.txt`.
 
 ## Run it
 

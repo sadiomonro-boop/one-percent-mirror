@@ -8,7 +8,7 @@ reassurance about the phone dying, then the phone died at 1%.
 
 import os
 
-LINE = "My last words were 'don't worry, my phone's about to die' — then it died at 1% and now everyone thinks I died."
+LINE = "My phone died at 1% mid-text saying 'don't worry, my phone's about to die', so now everyone thinks I died."
 
 
 def main():
